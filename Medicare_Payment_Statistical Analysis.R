@@ -1,6 +1,6 @@
 rm(list=ls())
 #-----------------IMPORTING LIBRARIES-----------------------------------
-
+# Import all the libraries 
 library(readxl)
 library(plyr)
 library(tidyr)
@@ -49,7 +49,7 @@ ncol(income.dataset)
 names(ipps.payment.dataset)
 names(perf.score.dataset)
 
-names(perf.score.dataset)[names(perf.score.dataset) == "ï..facility.id"] <- "facility.id"
+names(perf.score.dataset)[names(perf.score.dataset) == "Ã¯..facility.id"] <- "facility.id"
 names(ipps.payment.dataset)[names(ipps.payment.dataset) == "provider.id"] <- "facility.id"
 
 income.dataset$state = state.abb[match(income.dataset$state,state.name)]
